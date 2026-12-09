@@ -54,7 +54,13 @@ a:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outli
 .button.secondary:hover { border-color: var(--accent); }
 .hero-note { color: var(--muted); font-size: .9rem; }
 .hero-shot { margin: 0; }
-.hero-shot img, .gallery img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(15,23,42,.10); }
+.hero-shot img, .gallery img {
+  width: 100%; height: auto; border-radius: var(--radius);
+  border: 1px solid #cbd5e1;
+  outline: 1px solid rgba(15, 23, 42, .08);
+  outline-offset: -1px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, .08), 0 18px 44px rgba(15, 23, 42, .22);
+}
 figcaption { color: var(--muted); font-size: .92rem; margin-top: .5rem; }
 
 .section { padding: clamp(2rem, 5vw, 3.5rem) clamp(1rem, 4vw, 3rem); max-width: 1180px; margin: 0 auto; }
