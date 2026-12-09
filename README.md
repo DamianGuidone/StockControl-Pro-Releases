@@ -2,14 +2,11 @@
 
 **StockControl-Pro** es un POS modular para despensas de alimentos fraccionados: inventario permanente, venta con balanza y merma, caja, compras, reportes y facturación en el núcleo del sistema.
 
-Este repositorio es **solo de distribución**: contiene el instalador para Windows y las notas de cada versión. No incluye código fuente.
+Este repositorio es **solo de distribución**: contendrá el instalador para Windows y las notas de cada versión. No incluye código fuente.
 
-## Descargar
+## Descargar — próximamente
 
-- **Instalador (última versión):** https://github.com/DamianGuidone/StockControl-Pro-Releases/releases/latest/download/StockControl-Pro-setup-1.0.0.exe
-- **Todas las versiones:** https://github.com/DamianGuidone/StockControl-Pro-Releases/releases
-
-Cada Release incluye `SHA256SUMS.txt` para verificar que el archivo descargado no se haya alterado.
+**Próximamente:** la primera descarga oficial se publicará en este repositorio en cuanto esté lista la versión inicial. Cuando esté disponible, cada Release incluirá el instalador y `SHA256SUMS.txt` para verificar que el archivo descargado no se haya alterado.
 
 ## Requisitos
 

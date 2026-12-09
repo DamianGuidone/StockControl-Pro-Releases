@@ -52,6 +52,7 @@ a:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outli
 .button.primary:hover { background: var(--accent-dark); }
 .button.secondary { border-color: var(--line); color: var(--ink); background: #fff; }
 .button.secondary:hover { border-color: var(--accent); }
+.button.is-disabled { opacity: .62; cursor: not-allowed; pointer-events: none; }
 .hero-note { color: var(--muted); font-size: .9rem; }
 .hero-shot { margin: 0; }
 .hero-shot img, .gallery img {
