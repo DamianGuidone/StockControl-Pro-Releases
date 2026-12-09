@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StockControl-Pro — POS para despensas fraccionadas</title>
+  <meta name="description" content="StockControl-Pro: inventario permanente, venta fraccionada con balanza, caja, compras y facturación en el núcleo. Descargá el instalador para Windows.">
+  <meta property="og:title" content="StockControl-Pro">
+  <meta property="og:description" content="POS modular para despensas de alimentos fraccionados.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/81-pos.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="StockControl-Pro — inicio">StockControl<span>-Pro</span></a>
+    <nav aria-label="Principal">
+      <a href="#funciones">Funciones</a>
+      <a href="#capturas">Capturas</a>
+      <a href="#requisitos">Requisitos</a>
+      <a class="nav-cta" href="#descargar">Descargar</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">POS modular para despensas</p>
+        <h1>Vendé fraccionado sin perder stock, caja ni control fiscal.</h1>
+        <p class="lead">Inventario permanente por depósito, venta con peso de balanza y merma controlada, compras con costo promedio, caja con arqueo y comprobante por cada venta — todo en una sola aplicación que sigue funcionando sin internet.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://github.com/DamianGuidone/StockControl-Pro-Releases/releases/latest/download/StockControl-Pro-setup-1.0.0.exe">Descargar instalador para Windows</a>
+          <a class="button secondary" href="https://github.com/DamianGuidone/StockControl-Pro-Releases/releases">Ver todas las versiones</a>
+        </div>
+        <p class="hero-note">Instalador oficial · Windows · Verificable con el SHA-256 incluido en cada Release.</p>
+      </div>
+      <figure class="hero-shot">
+        <img src="assets/81-pos.png" alt="Pantalla principal de venta de StockControl-Pro con escáner de productos, carrito y botón de cobro">
+        <figcaption>Pantalla de venta: escaneo en dos pasos, cobro con pagos múltiples y emisión del comprobante.</figcaption>
+      </figure>
+    </section>
+
+    <section id="funciones" class="section">
+      <h2>Sistema completo, por módulos activables</h2>
+      <div class="grid">
+        <article><h3>Venta fraccionada y balanza</h3><p>Cantidades reales pesadas por balanza RS232‑USB, merma registrada y precio calculado sobre la cantidad efectivamente despachada.</p></article>
+        <article><h3>Facturación en el núcleo</h3><p>Cada venta genera exactamente un comprobante. Modos fiscal, interno auditado y contingencia con regularización, sin atajos ocultos.</p></article>
+        <article><h3>Inventario y compras</h3><p>Stock por depósito con movimientos inmutables, compras a proveedor con costo promedio ponderado, transferencias, conteos y kardex.</p></article>
+        <article><h3>Caja y cuentas</h3><p>Apertura, arqueos, retiros y cierre de caja; cuenta corriente con límite por cliente y reportes del día.</p></article>
+        <article><h3>Precios y proveedores</h3><p>IVA por categoría, reglas de precio con vista previa, importación desde Excel con lotes reversibles y comparativa de precios entre proveedores.</p></article>
+        <article><h3>Opera offline</h3><p>El POS sigue vendiendo sin conexión y sincroniza al reconectar, sin duplicar ventas (idempotencia incluida).</p></article>
+      </div>
+    </section>
+
+    <section id="capturas" class="section alt">
+      <h2>Así se ve en el mostrador</h2>
+      <div class="gallery">
+        <figure>
+          <img src="assets/81-pos.png" alt="Pantalla de venta en netbook con densidad compacta" loading="lazy">
+          <figcaption><strong>Venta</strong> — escaneo, carrito y cobro en pantalla pensada para netbooks de mostrador.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/67-ticket-multipago.png" alt="Ticket final con pagos múltiples y leyenda del comprobante" loading="lazy">
+          <figcaption><strong>Ticket y comprobante</strong> — pagos múltiples con vuelto y leyenda fiscal visible.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/75-dashboard.png" alt="Panel de indicadores del negocio con ventas y alertas" loading="lazy">
+          <figcaption><strong>Dashboard</strong> — ventas, contexto del día y alertas de stock, vencimientos y precios.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/73-kardex.png" alt="Kardex de movimientos de stock por producto y depósito" loading="lazy">
+          <figcaption><strong>Depósito</strong> — kardex de movimientos con filtros y exportación a Excel.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="como-titulo">
+      <h2 id="como-titulo">Puesta en marcha en tres pasos</h2>
+      <ol class="steps">
+        <li><strong>Instalá</strong> el servidor del comercio (Windows + PostgreSQL 16+) con el instalador descargado.</li>
+        <li><strong>Completá el asistente inicial</strong>: empresa, sucursal, depósito y usuarios. La credencial de soporte se muestra una sola vez — guardala.</li>
+        <li><strong>Empezá a vender</strong>: cargá productos y precios (o importalos desde Excel), conectá la balanza si la usás y calibrá credenciales fiscales en la instalación.</li>
+      </ol>
+    </section>
+
+    <section id="requisitos" class="section alt">
+      <h2>Requisitos</h2>
+      <div class="grid two">
+        <article><h3>Equipo servidor</h3><p>Windows · PostgreSQL 16 o superior · espacio para la base de datos local.</p></article>
+        <article><h3>Terminales de venta</h3><p>Chrome o Edge actualizado (la balanza serie‑USB usa Web Serial). Netbooks de 1366&nbsp;px o superiores recomendadas.</p></article>
+        <article><h3>Red</h3><p>Red local si hay varias terminales o sucursales conectadas al mismo servidor.</p></article>
+        <article><h3>Verificación de la descarga</h3><p>Comprobá el SHA‑256 del instalador contra `SHA256SUMS.txt` incluido en el Release.</p></article>
+      </div>
+    </section>
+
+    <section id="descargar" class="section download">
+      <h2>Descargá StockControl-Pro</h2>
+      <p>Instalador oficial para Windows. Sin cuenta de GitHub y sin código fuente: este sitio solo distribuye el programa.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="https://github.com/DamianGuidone/StockControl-Pro-Releases/releases/latest/download/StockControl-Pro-setup-1.0.0.exe">Descargar la última versión</a>
+        <a class="button secondary" href="https://github.com/DamianGuidone/StockControl-Pro-Releases/releases">Historial de versiones</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>StockControl-Pro</strong> — desarrollado por Damián Guidone.</p>
+    <p>Repositorio oficial de descargas. El código fuente no se publica en este sitio.</p>
+  </footer>
+</body>
+</html>
